@@ -1,3 +1,13 @@
+## Français
+
+Runtime axé sécurité pour exécuter des composants WebAssembly via MCP. Exemple : connecter un composant aux outils d’un agent dans un environnement contrôlé et consulter les limites de sécurité.
+
+## English
+
+A security-oriented runtime for running WebAssembly Components through MCP. Example: connect a component to an agent’s tools in a controlled environment and review the security boundaries.
+
+---
+
 <div align="center">
   <h1 align="center">Wassette</h1>
   <p><b>A security-oriented runtime that runs WebAssembly Components via MCP</b></p>
